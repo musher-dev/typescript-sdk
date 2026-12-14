@@ -1,7 +1,7 @@
 # Musher TypeScript SDK
 
 [![npm](https://img.shields.io/npm/v/@musher-dev/musher-sdk)](https://www.npmjs.com/package/@musher-dev/musher-sdk)
-[![CI](https://github.com/musher-dev/typescript-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/musher-dev/typescript-sdk/actions/workflows/ci.yml)
+[![Validate](https://github.com/musher-dev/typescript-sdk/actions/workflows/validate.yml/badge.svg)](https://github.com/musher-dev/typescript-sdk/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 ![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen)
 
