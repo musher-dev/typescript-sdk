@@ -104,6 +104,10 @@ See [`examples/`](./examples/) for 15 runnable examples covering basic operation
 
 ## Development
 
+Work on this repository from [development-container](https://github.com/musher-dev/development-container),
+which provides Node, pnpm (through corepack), Task and Lefthook. Clone and set it up there with
+`task repos:clone -- typescript-sdk` and `task repos:setup -- typescript-sdk`, then:
+
 ```bash
 pnpm install
 task check   # format + lint + types + test
